@@ -1,4 +1,12 @@
 # Auto-NIC-Configurator
+
+> [!WARNING]
+> **This project is archived and no longer maintained.**
+>
+> I built it in 2023 as a fun project while learning to code, and I'm keeping it online as a part of my history.
+>
+> Please don't use it in production: it has outdated dependencies and known bugs. For example, starting it as admin resets your first network adapter to DHCP.
+
 ![GitHub tag (latest SemVer pre-release)](https://img.shields.io/github/v/tag/Skyfay/Auto-Nic-Configurator?label=Version)
 ![GitHub (Pre-)Release Date](https://img.shields.io/github/release-date-pre/Skyfay/Auto-Nic-Configurator)
 ![GitHub contributors](https://img.shields.io/github/contributors/Skyfay/Auto-Nic-Configurator)
